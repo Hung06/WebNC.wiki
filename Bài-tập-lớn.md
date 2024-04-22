@@ -28,8 +28,8 @@ Database:
 
 2.Chức năng chính 
 2.1 What..?Why..?How..?
-+Tải file 
-+Hiển thị file
-+Registration> 
-+CRUD môn học và tài liệu
-+Satustics
++ Tải file 
++ Hiển thị file
++ Registration> 
++ CRUD môn học và tài liệu
++ Satustics
