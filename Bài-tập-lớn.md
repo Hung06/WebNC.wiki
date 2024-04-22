@@ -1,11 +1,11 @@
 Welcome to the WebNC wiki!
-#Introduction: 
+# Introduction: 
 
 Why?
 What?
 How?
 
-#UML project
+# UML project
 1.Sơ đồ cấu trúc(Structural diagram)
 2.Sơ đồ chi tiết (Behavioral diagram)
 
