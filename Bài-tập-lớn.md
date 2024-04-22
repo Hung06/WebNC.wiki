@@ -33,3 +33,8 @@ Database:
 + Registration> 
 + CRUD môn học và tài liệu
 + Satustics
+
+# Note : Nộp bài tập lớn:
++ Báo cáo (Report, deployment link)
++ Slides
++ Source Codes (before deployment)
